@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f472b6;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Animated floating particles -->
+    <style>
+      @keyframes floatUp {
+        0% { transform: translateY(0) translateX(0); opacity: 0; }
+        10% { opacity: 0.6; }
+        90% { opacity: 0.6; }
+        100% { transform: translateY(-320px) translateX(var(--dx)); opacity: 0; }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; r: 80; }
+        50% { opacity: 0.6; r: 120; }
+      }
+      
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      
+      .particle {
+        animation: floatUp 15s infinite linear;
+      }
+      
+      .glow-circle {
+        animation: pulse 4s ease-in-out infinite;
+      }
+      
+      .rotating-ring {
+        animation: rotate 20s linear infinite;
+      }
+      
+      .shimmer-text {
+        animation: shimmer 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Animated glow circles (background) -->
+  <circle class="glow-circle" cx="200" cy="100" r="80" fill="url(#glow1)" />
+  <circle class="glow-circle" cx="1000" cy="80" r="100" fill="url(#glow2)" style="animation-delay: 1s;" />
+  <circle class="glow-circle" cx="600" cy="250" r="90" fill="url(#glow3)" style="animation-delay: 2s;" />
+  
+  <!-- Rotating geometric rings (subtle, background) -->
+  <g opacity="0.08">
+    <circle class="rotating-ring" cx="300" cy="150" r="60" fill="none" stroke="#60a5fa" stroke-width="1" stroke-dasharray="10,10" />
+    <circle class="rotating-ring" cx="900" cy="120" r="40" fill="none" stroke="#a78bfa" stroke-width="1" stroke-dasharray="8,8" style="animation-direction: reverse; animation-duration: 15s;" />
+    <circle class="rotating-ring" cx="600" cy="200" r="80" fill="none" stroke="#f472b6" stroke-width="0.5" stroke-dasharray="15,15" style="animation-duration: 25s;" />
+  </g>
+  
+  <!-- Floating particles (animated) -->
+  <g fill="none" stroke-width="1.5" opacity="0.5">
+    <circle class="particle" cx="100" cy="280" r="2" stroke="#60a5fa" style="--dx: 50px; animation-duration: 12s; animation-delay: 0s;" />
+    <circle class="particle" cx="250" cy="290" r="1.5" stroke="#a78bfa" style="--dx: -30px; animation-duration: 18s; animation-delay: 1s;" />
+    <circle class="particle" cx="400" cy="285" r="2.5" stroke="#f472b6" style="--dx: 40px; animation-duration: 15s; animation-delay: 2s;" />
+    <circle class="particle" cx="550" cy="295" r="1.5" stroke="#60a5fa" style="--dx: -20px; animation-duration: 20s; animation-delay: 0.5s;" />
+    <circle class="particle" cx="700" cy="280" r="2" stroke="#a78bfa" style="--dx: 60px; animation-duration: 14s; animation-delay: 1.5s;" />
+    <circle class="particle" cx="850" cy="290" r="1.5" stroke="#f472b6" style="--dx: -40px; animation-duration: 16s; animation-delay: 2.5s;" />
+    <circle class="particle" cx="1000" cy="285" r="2.5" stroke="#60a5fa" style="--dx: 30px; animation-duration: 13s; animation-delay: 0.8s;" />
+    <circle class="particle" cx="1150" cy="295" r="1.5" stroke="#a78bfa" style="--dx: -50px; animation-duration: 17s; animation-delay: 3s;" />
+    
+    <!-- Second row of particles -->
+    <circle class="particle" cx="50" cy="150" r="2" stroke="#60a5fa" style="--dx: 20px; animation-duration: 10s; animation-delay: 4s;" />
+    <circle class="particle" cx="300" cy="50" r="1.5" stroke="#a78bfa" style="--dx: -15px; animation-duration: 12s; animation-delay: 5s;" />
+    <circle class="particle" cx="600" cy="30" r="2" stroke="#f472b6" style="--dx: 25px; animation-duration: 11s; animation-delay: 2s;" />
+    <circle class="particle" cx="900" cy="40" r="1.5" stroke="#60a5fa" style="--dx: -35px; animation-duration: 13s; animation-delay: 1s;" />
+    <circle class="particle" cx="1100" cy="60" r="2" stroke="#a78bfa" style="--dx: 15px; animation-duration: 9s; animation-delay: 3s;" />
+  </g>
+  
+  <!-- Grid pattern (subtle, static) -->
+  <g opacity="0.03" stroke="#ffffff" stroke-width="0.5">
+    <line x1="0" y1="0" x2="1200" y2="0" />
+    <line x1="0" y1="50" x2="1200" y2="50" />
+    <line x1="0" y1="100" x2="1200" y2="100" />
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="250" x2="1200" y2="250" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="0" y1="0" x2="0" y2="300" />
+    <line x1="100" y1="0" x2="100" y2="300" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="300" y1="0" x2="300" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="500" y1="0" x2="500" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="700" y1="0" x2="700" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="900" y1="0" x2="900" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+    <line x1="1100" y1="0" x2="1100" y2="300" />
+    <line x1="1200" y1="0" x2="1200" y2="300" />
+  </g>
+  
+  <!-- Foreground content (title & subtitle) - HIGH Z-INDEX -->
+  <g style="pointer-events: none;">
+    <!-- Title background glow -->
+    <rect x="50" y="70" width="1100" height="120" rx="16" fill="rgba(15, 23, 42, 0.7)" filter="drop-shadow(0 8px 32px rgba(96, 165, 250, 0.2))" />
+    
+    <!-- Title -->
+    <text x="600" y="135" 
+          text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-weight="800" 
+          font-size="48" 
+          fill="url(#titleGradient)"
+          style="letter-spacing: -0.02em;"
+          paint-order="stroke fill"
+          stroke="rgba(15, 23, 42, 0.5)"
+          stroke-width="0.5">
+      Awesome Ontology Application SDK
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" 
+          text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-weight="400" 
+          font-size="18" 
+          fill="url(#subtitleGradient)"
+          style="letter-spacing: 0.01em;">
+      Curated SaaS &amp; Open-Source Type-Safe SDKs • GraphQL Engines • Ontology-Native Data Layers
+    </text>
+    
+    <!-- Tagline badges -->
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <!-- Badge 1 -->
+      <rect x="400" y="210" width="140" height="28" rx="14" fill="rgba(96, 165, 250, 0.15)" stroke="rgba(96, 165, 250, 0.4)" stroke-width="1" />
+      <text x="470" y="230" text-anchor="middle" fill="#60a5fa" dominant-baseline="middle">🔷 Type-Safe</text>
+      
+      <!-- Badge 2 -->
+      <rect x="550" y="210" width="160" height="28" rx="14" fill="rgba(167, 139, 250, 0.15)" stroke="rgba(167, 139, 250, 0.4)" stroke-width="1" />
+      <text x="630" y="230" text-anchor="middle" fill="#a78bfa" dominant-baseline="middle">🧠 Ontology-Native</text>
+      
+      <!-- Badge 3 -->
+      <rect x="720" y="210" width="120" height="28" rx="14" fill="rgba(244, 114, 182, 0.15)" stroke="rgba(244, 114, 182, 0.4)" stroke-width="1" />
+      <text x="780" y="230" text-anchor="middle" fill="#f472b6" dominant-baseline="middle">⚡ Real-Time</text>
+      
+      <!-- Badge 4 -->
+      <rect x="850" y="210" width="130" height="28" rx="14" fill="rgba(34, 197, 94, 0.15)" stroke="rgba(34, 197, 94, 0.4)" stroke-width="1" />
+      <text x="915" y="230" text-anchor="middle" fill="#22c55e" dominant-baseline="middle">📦 Open-Source</text>
+    </g>
+    
+    <!-- Version/Date indicator -->
+    <text x="600" y="265" 
+          text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-weight="400" 
+          font-size="11" 
+          fill="rgba(148, 163, 184, 0.6)"
+          style="letter-spacing: 0.05em; text-transform: uppercase;">
+      Last Updated: March 2026  •  Community Curated  •  PRs Welcome
+    </text>
+  </g>
+  
+  <!-- Subtle shimmer overlay on title -->
+  <text x="600" y="135" 
+        text-anchor="middle" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-weight="800" 
+        font-size="48" 
+        fill="none"
+        stroke="url(#titleGradient)"
+        stroke-width="0.5"
+        stroke-opacity="0.3"
+        style="letter-spacing: -0.02em;">
+    <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite" />
+  </text>
+</svg>
