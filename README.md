@@ -6,7 +6,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Ontology-Application-SDK?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Ontology-Application-SDK?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
 <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Ontology-Application-SDK?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
 <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Ontology-Application-SDK?style=flat-square&logo=github&color=orange" alt="GitHub Issues" />
 <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Ontology-Application-SDK?style=flat-square&color=green" alt="License" />
@@ -44,7 +44,7 @@ The **Ontology Application SDK** market sits at the intersection of **GraphQL/OR
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description | License |
+| Project | ⭐ GitHub_Stars | Description | License |
 |---------|---------|-------------|---------|
 | **[prisma/prisma](https://github.com/prisma/prisma)** | [![GitHub Repo stars](https://img.shields.io/github/stars/prisma/prisma?style=social)](https://github.com/prisma/prisma/stargazers) **47.8K** | Next-generation ORM with Prisma Client (auto-generated type-safe query builder), Prisma Migrate, Prisma Studio. Schema-first modeling in `schema.prisma`. Supports PostgreSQL, SQLite, MySQL, SQL Server, MongoDB, CockroachDB. | Apache-2.0 |
 | **[hasura/graphql-engine](https://github.com/hasura/graphql-engine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social)](https://github.com/hasura/graphql-engine/stargazers) **32.1K** | Open-source GraphQL Engine (Community Edition, Apache 2.0) that turns PostgreSQL/BigQuery schemas into GraphQL APIs with auto-generated queries, relationships, aggregations, and declarative permissions. | Apache-2.0 |
@@ -53,7 +53,7 @@ The **Ontology Application SDK** market sits at the intersection of **GraphQL/OR
 
 ### Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description | License |
+| Project | ⭐ GitHub_Stars | Description | License |
 |---------|---------|-------------|---------|
 | **[apollographql/apollo-client](https://github.com/apollographql/apollo-client)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apollographql/apollo-client?style=social)](https://github.com/apollographql/apollo-client/stargazers) **18.5K** | Comprehensive GraphQL client with normalized cache, reactive variables, pagination helpers, and framework integrations (React, Vue, Svelte, iOS, Android). | MIT |
 | **[supabase/supabase](https://github.com/supabase/supabase)** | [![GitHub Repo stars](https://img.shields.io/github/stars/supabase/supabase?style=social)](https://github.com/supabase/supabase/stargazers) **72K+** | The full Supabase platform (PostgreSQL + Auth + Realtime + Storage + Edge Functions) — self-hostable with Docker. | Apache-2.0 / MIT |
